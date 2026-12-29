@@ -208,7 +208,7 @@ Hi, I'm **Khong Huu Toan (ToanKH)** — a **Senior Full-Stack Developer & Tech L
     </td>
     <td align="center">
       <a href="https://roadmap.sh">
-        <img src="https://roadmap.sh/card/tall/68f4de2217747caa5acfed49?variant=dark&roadmaps=%2Cnodejs%2Creact%2Caws" alt="roadmap.sh" />
+        <img src="https://roadmap.sh/card/tall/6902f656b0418a041e786479?variant=dark&roadmaps=full-stack%2Cai-engineer%2Cnodejs%2Caws" alt="roadmap.sh" />
       </a>
     </td>
   </tr>
