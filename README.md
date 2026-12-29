@@ -140,26 +140,26 @@ Hi, I'm **Khong Huu Toan (ToanKH)** — a **Senior Full-Stack Developer & Tech L
 <div align="center">
   <table>
     <tr>
-      <td>
+      <td align="center">
         <a href="https://github.com/toankh-dev/Invoice-OCR">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=toankh-dev&repo=Invoice-OCR&theme=tokyonight&hide_border=true&border_radius=12" alt="Invoice-OCR" />
+          <img src="https://opengraph.githubassets.com/1/toankh-dev/Invoice-OCR" width="400" alt="Invoice-OCR" />
         </a>
       </td>
-      <td>
+      <td align="center">
         <a href="https://github.com/toankh-dev/chat-bot">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=toankh-dev&repo=chat-bot&theme=tokyonight&hide_border=true&border_radius=12" alt="chat-bot" />
+          <img src="https://opengraph.githubassets.com/1/toankh-dev/chat-bot" width="400" alt="chat-bot" />
         </a>
       </td>
     </tr>
     <tr>
-      <td>
+      <td align="center">
         <a href="https://github.com/toankh-dev/shop">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=toankh-dev&repo=shop&theme=tokyonight&hide_border=true&border_radius=12" alt="shop" />
+          <img src="https://opengraph.githubassets.com/1/toankh-dev/shop" width="400" alt="shop" />
         </a>
       </td>
-      <td>
+      <td align="center">
         <a href="https://github.com/toankh-dev/iot-healt-monitoring">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=toankh-dev&repo=iot-healt-monitoring&theme=tokyonight&hide_border=true&border_radius=12" alt="iot-healt-monitoring" />
+          <img src="https://opengraph.githubassets.com/1/toankh-dev/iot-healt-monitoring" width="400" alt="iot-healt-monitoring" />
         </a>
       </td>
     </tr>
@@ -178,8 +178,12 @@ Hi, I'm **Khong Huu Toan (ToanKH)** — a **Senior Full-Stack Developer & Tech L
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=toankh-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="ToanKH GitHub Stats" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=toankh-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+<img height="170em" src="https://github-readme-stats-fast.vercel.app/api?username=toankh-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="ToanKH GitHub Stats" />
+<img height="170em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=toankh-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<br />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=toankh-dev&theme=tokyonight" width="90%" alt="GitHub Profile Details" />
 
 <br />
 
@@ -209,14 +213,6 @@ Hi, I'm **Khong Huu Toan (ToanKH)** — a **Senior Full-Stack Developer & Tech L
     </td>
   </tr>
 </table>
-
-<br />
-
-<details>
-  <summary><strong>🏆 GitHub Profile Trophy</strong></summary>
-  <br />
-  <img src="https://github-profile-trophy.vercel.app/?username=toankh-dev&no-frame=true&theme=tokyonight" alt="GitHub Profile Trophy" />
-</details>
 
 </div>
 
