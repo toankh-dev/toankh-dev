@@ -132,6 +132,7 @@ Hi, I'm **Khong Huu Toan (ToanKH)** — a **Senior Full-Stack Developer & Tech L
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| 🛡️ [**agent-harness**](https://github.com/toankh-dev/agent-harness) | 2-layer reusable **Harness Engineering** toolkit providing deterministic `PreToolUse` / `PostToolUse` guardrails, secret/commit gates, and self-healing verification loops for AI coding agents. | `Python` `Ruff` `AI Agents` `Claude Code` |
 | 🧾 [**Invoice-OCR**](https://github.com/toankh-dev/Invoice-OCR) | AI-powered invoice document intelligence pipeline that extracts structured `vendor`, `date`, and `total_price` data from raw invoice images. | `Python` `PaddleOCR` `Gemini LLM` |
 | 🤖 [**chat-bot**](https://github.com/toankh-dev/chat-bot) | Conversational AI assistant designed for interactive Q&A and automated support workflows. | `Python` `AI / NLP` `LLM` |
 | 🛍️ [**shop**](https://github.com/toankh-dev/shop) | Modern luxury e-commerce web application featuring sleek product showcases and storefront UX. | `TypeScript` `Full-Stack Web` |
@@ -141,25 +142,25 @@ Hi, I'm **Khong Huu Toan (ToanKH)** — a **Senior Full-Stack Developer & Tech L
   <table>
     <tr>
       <td align="center">
-        <a href="https://github.com/toankh-dev/Invoice-OCR">
-          <img src="https://opengraph.githubassets.com/1/toankh-dev/Invoice-OCR" width="400" alt="Invoice-OCR" />
+        <a href="https://github.com/toankh-dev/agent-harness">
+          <img src="https://opengraph.githubassets.com/1/toankh-dev/agent-harness" width="400" alt="agent-harness" />
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/toankh-dev/chat-bot">
-          <img src="https://opengraph.githubassets.com/1/toankh-dev/chat-bot" width="400" alt="chat-bot" />
+        <a href="https://github.com/toankh-dev/Invoice-OCR">
+          <img src="https://opengraph.githubassets.com/1/toankh-dev/Invoice-OCR" width="400" alt="Invoice-OCR" />
         </a>
       </td>
     </tr>
     <tr>
       <td align="center">
-        <a href="https://github.com/toankh-dev/shop">
-          <img src="https://opengraph.githubassets.com/1/toankh-dev/shop" width="400" alt="shop" />
+        <a href="https://github.com/toankh-dev/chat-bot">
+          <img src="https://opengraph.githubassets.com/1/toankh-dev/chat-bot" width="400" alt="chat-bot" />
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/toankh-dev/iot-healt-monitoring">
-          <img src="https://opengraph.githubassets.com/1/toankh-dev/iot-healt-monitoring" width="400" alt="iot-healt-monitoring" />
+        <a href="https://github.com/toankh-dev/shop">
+          <img src="https://opengraph.githubassets.com/1/toankh-dev/shop" width="400" alt="shop" />
         </a>
       </td>
     </tr>
