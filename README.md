@@ -132,7 +132,6 @@ Hi, I'm **Khong Huu Toan (ToanKH)** — a **Senior Full-Stack Developer & Tech L
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| 🛡️ [**agent-harness**](https://github.com/toankh-dev/agent-harness) | 2-layer reusable **Harness Engineering** toolkit providing deterministic `PreToolUse` / `PostToolUse` guardrails, secret/commit gates, and self-healing verification loops for AI coding agents. | `Python` `Ruff` `AI Agents` `Claude Code` |
 | 🧾 [**Invoice-OCR**](https://github.com/toankh-dev/Invoice-OCR) | AI-powered invoice document intelligence pipeline that extracts structured `vendor`, `date`, and `total_price` data from raw invoice images. | `Python` `PaddleOCR` `Gemini LLM` |
 | 🤖 [**chat-bot**](https://github.com/toankh-dev/chat-bot) | Conversational AI assistant designed for interactive Q&A and automated support workflows. | `Python` `AI / NLP` `LLM` |
 | 🛍️ [**shop**](https://github.com/toankh-dev/shop) | Modern luxury e-commerce web application featuring sleek product showcases and storefront UX. | `TypeScript` `Full-Stack Web` |
@@ -142,25 +141,25 @@ Hi, I'm **Khong Huu Toan (ToanKH)** — a **Senior Full-Stack Developer & Tech L
   <table>
     <tr>
       <td align="center">
-        <a href="https://github.com/toankh-dev/agent-harness">
-          <img src="https://opengraph.githubassets.com/1/toankh-dev/agent-harness" width="400" alt="agent-harness" />
-        </a>
-      </td>
-      <td align="center">
         <a href="https://github.com/toankh-dev/Invoice-OCR">
           <img src="https://opengraph.githubassets.com/1/toankh-dev/Invoice-OCR" width="400" alt="Invoice-OCR" />
         </a>
       </td>
-    </tr>
-    <tr>
       <td align="center">
         <a href="https://github.com/toankh-dev/chat-bot">
           <img src="https://opengraph.githubassets.com/1/toankh-dev/chat-bot" width="400" alt="chat-bot" />
         </a>
       </td>
+    </tr>
+    <tr>
       <td align="center">
         <a href="https://github.com/toankh-dev/shop">
           <img src="https://opengraph.githubassets.com/1/toankh-dev/shop" width="400" alt="shop" />
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/toankh-dev/iot-healt-monitoring">
+          <img src="https://opengraph.githubassets.com/1/toankh-dev/iot-healt-monitoring" width="400" alt="iot-healt-monitoring" />
         </a>
       </td>
     </tr>
@@ -168,6 +167,8 @@ Hi, I'm **Khong Huu Toan (ToanKH)** — a **Senior Full-Stack Developer & Tech L
 </div>
 
 ### 🚀 Enterprise & Applied AI Highlights
+
+- 🛡️ **Multi-Runtime AI Agent Harness**: Engineered a 2-layer deterministic harness for **Claude Code, Antigravity, and Codex** featuring `PreToolUse` / `PostToolUse` / `SubagentStop` / `PreCompact` guardrails, AST architecture boundary checks, real-time circuit breakers, 24+ golden & LLM-as-a-Judge evals, and a local FinOps Token & Cache-Drop observability dashboard.
 
 - 🧠 **AI Code-to-Document & Test Automation Platform**: Engineered a full-stack AI developer platform using **FastAPI, MongoDB (Motor), OpenAI, ANTLR4, MQTT, GitPython, PlantUML, Azure, and Docker** — automating source code parsing, Basic/Detail Design generation, UML diagramming, security audit workflows, and Unit Test generation.
 - 💬 **Enterprise RAG Knowledge Assistant** *(Tech Lead — Team of 10)*: Architected an AI-integrated **Retrieval-Augmented Generation (RAG)** system using **Node.js, Next.js, Python, Qdrant, PostgreSQL, AWS, Docker, and LocalStack** to index and synchronize business specs, source code, and QA documents for instant engineering Q&A.
